@@ -4,16 +4,16 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-DENUE_RAW = ROOT / "Datos abiertos" / "raw" / "DENUE"
+DENUE_RAW = ROOT / "Datos_abiertos" / "raw" / "DENUE"
 ILMM_XLSX = (
     ROOT
-    / "Datos abiertos"
+    / "Datos_abiertos"
     / "ILMM"
     / "ilmm_2025_bd_xlsx"
     / "base_datos"
     / "EAP_ESTIMACIONES_PEA_OCU_INF_2025_T1.xlsx"
 )
-PROCESSED = ROOT / "Datos abiertos" / "processed" / "datos_limpios_integrados.csv"
+PROCESSED = ROOT / "Datos_abiertos" / "processed" / "datos_limpios_integrados.csv"
 
 DENUE_COLS = ["cve_ent", "cve_mun", "entidad", "municipio", "codigo_act", "per_ocu"]
 
