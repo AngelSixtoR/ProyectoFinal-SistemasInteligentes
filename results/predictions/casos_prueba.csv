@@ -1,0 +1,6 @@
+cvegeo,municipio,observado,estimado,error_abs,caso,descripcion,detalle
+09016,"Miguel Hidalgo, Ciudad de México",0.5976,0.5746,0.023,1,Alta diversificación económica,"diversificación=0.740, 25,332 establecimientos"
+15030,"Chiconcuac, México",0.6735,0.6097,0.0638,2,Alta concentración comercial,comercio=70.5% de los establecimientos
+15006,"Almoloya del Río, México",0.6092,0.5727,0.0365,3,Predominio manufacturero,manufactura=50.8% de los establecimientos
+14056,"Santa María del Oro, Jalisco",0.5455,0.5306,0.0149,4,Baja cantidad de unidades económicas,solo 57 establecimientos registrados
+14050,"Jocotepec, Jalisco (focal)",0.576,0.5687,0.0073,5,Estructura similar a otro con mejores indicadores,similar a Tala (Jalisco): observado focal=0.576 vs vecino=0.583; estimación focal=0.569
